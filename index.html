@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter | Work In Progress</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+ 
+    <header>
+        <div class="header-content">
+            <h1>Global Currency Converter</h1>
+            <p>Team: <strong>Work In Progress</strong></p>
+        </div>
+    </header>
+ 
+    <div class="content-wrapper">
+       
+        <main class="converter-card">
+            <section>
+                <h2>💱 Convert Now</h2>
+                <form>
+                    <div class="input-group">
+                        <label>Source Currency</label>
+                        <div class="flag-row" >
+                            <img src="https://flagcdn.com/w40/in.png" alt="India">
+                            <img src="https://flagcdn.com/w40/us.png" alt="USA">
+                            <img src="https://flagcdn.com/w40/gb.png" alt="UK">
+                        </div>
+                        <select required>
+                            <option value="" disabled selected>Select Source</option>
+                            <option>India - INR</option>
+                            <option>USA - USD</option>
+                            <option>UK - GBP</option>
+                             <option>Germany - EUR</option>
+                            <option >Japan - JPY</option>
+                            <option>Australia - AUD</option>
+                            <option>Canada - CAD</option>
+                           
+                           
+           
+                        </select>
+                    </div>
+ 
+                    <div class="input-group">
+                        <label>Destination Currency</label>
+                        <div class="flag-row">
+                            <img src="https://flagcdn.com/w40/jp.png" alt="Japan">
+                            <img src="https://flagcdn.com/w40/au.png" alt="Australia">
+                            <img src="https://flagcdn.com/w40/ca.png" alt="Canada">
+                        </div>
+                        <select required>
+                            <option value="" disabled selected>Select Destination</option>
+                            <option>India - INR</option>
+                            <option>USA - USD</option>
+                             <option>UK - GBP</option>
+                             <option>Germany - EUR</option>
+                            <option>Japan - JPY</option>
+                            <option>Australia - AUD</option>
+                            <option>Canada - CAD</option>
+                        </select>
+                    </div>
+ 
+                    <div class="input-group">
+                        <label>Enter Amount</label>
+                        <input type="number" placeholder="e.g. 100.00" min="0.01" step="0.01" required>
+                    </div>
+ 
+                    <div class="button-row">
+                        <button type="submit" class="btn-convert">Convert</button>
+                        <button type="reset" class="btn-reset">Reset</button>
+                    </div>
+                </form>
+                </section>
+                 </main>
+               
+                    <div class="result-box">
+                        <label>Converted Amount</label>
+                        <output>---</output>
+                    </div>
+               
+           
+       
+ 
+    <aside class="sticky-note">
+  <h3>📌 Popular Rates</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Pair</th>
+        <th>Rate</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td id="pair-usd-inr">🇺🇸 USD -> 🇮🇳 INR</td>
+        <td id="rate-usd-inr">--</td>
+      </tr>
+      <tr>
+        <td id="pair-gbp-usd">🇬🇧 GBP -> 🇺🇸 USD</td>
+        <td id="rate-gbp-usd">--</td>
+      </tr>
+      <tr>
+        <td id="pair-eur-usd">🇪🇺 EUR -> 🇺🇸 USD</td>
+        <td id="rate-eur-usd">--</td>
+      </tr>
+      <tr>
+        <td id="pair-usd-jpy">🇺🇸 USD -> 🇯🇵 JPY</td>
+        <td id="rate-usd-jpy">--</td>
+      </tr>
+      <tr>
+        <td id="pair-aud-usd">🇦🇺 AUD -> 🇺🇸 USD</td>
+        <td id="rate-aud-usd">--</td>
+      </tr>
+      <tr>
+        <td id="pair-usd-cad">🇺🇸 USD -> 🇨🇦 CAD</td>
+        <td id="rate-usd-cad">--</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="note-footer" id="popular-updated">* Live data as of —</p>
+</aside>
+ 
+    </div>
+ 
+    <footer>
+        <div class="footer-content">
+            <p> By Team: <strong>Work In Progress</strong> </p>
+        </div>
+    </footer>
+ 
+    <script src="script.js" ></script>
+</body>
+</html>
